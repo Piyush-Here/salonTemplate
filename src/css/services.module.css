@@ -1,0 +1,81 @@
+.services {
+  padding: 100px 5%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.secTop {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.secEyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rose);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.secTop h2 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 400;
+}
+
+.srvGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: rgba(200, 123, 94, 0.1);
+}
+
+.srvItem {
+  background: var(--white);
+  padding: 2.5rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  transition: var(--transition-med);
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.srvItem:hover {
+  background: var(--rose-pale);
+}
+
+.srvNum {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  color: rgba(200, 123, 94, 0.3);
+  font-style: italic;
+  min-width: 2.5rem;
+  line-height: 1;
+}
+
+.srvItem h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.srvItem p {
+  color: var(--mid);
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.srvPrice {
+  margin-top: 0.8rem;
+  color: var(--rose);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .srvGrid {
+    grid-template-columns: 1fr;
+  }
+}

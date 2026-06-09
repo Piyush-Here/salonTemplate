@@ -1,0 +1,35 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; padding: 0;}
+
+:root {
+  /* Brand Palette */
+  --rose:          #C87B5E;
+  --rose-light:    #F2D4C8;
+  --rose-pale:     #FDF7F4;
+  --mauve:         #8B5E52;
+  --dark:          #1C0F0A;
+  --mid:           #5C3D35;
+  --text:          #2C1810;
+  --white:         #FFFCFA;
+
+  /* Typography */
+  --font-display:  'EB Garamond', serif;
+  --font-body:     'Jost', sans-serif;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 5%;
+
+  /* Radius */
+  --radius-pill: 50px;
+  --radius-card: 20px;
+  --radius-form: 12px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-med:  0.3s ease;
+  --transition-anim: 0.5s ease;
+}

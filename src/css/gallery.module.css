@@ -1,0 +1,64 @@
+.gallery {
+  background: var(--rose-pale);
+  padding: 100px 5%;
+}
+
+.galInner {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.secEyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rose);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.galInner h2 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 400;
+  margin-bottom: 3rem;
+}
+
+.galGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+
+.galImg {
+  aspect-ratio: 3 / 4;
+  background: linear-gradient(135deg, #E8C4B4, #D4937A);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 252, 250, 0.6);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: var(--transition-med);
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.galImg:hover {
+  filter: brightness(1.05);
+}
+
+.featured {
+  grid-column: 1 / -1;
+  aspect-ratio: 21 / 9;
+}
+
+@media (max-width: 768px) {
+  .galGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .featured {
+    grid-column: 1 / 3;
+  }
+}

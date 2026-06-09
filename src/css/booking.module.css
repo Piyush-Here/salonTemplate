@@ -1,0 +1,132 @@
+.booking {
+  background: var(--dark);
+  padding: 100px 5%;
+}
+
+.bookingInner {
+  max-width: 700px;
+  margin: auto;
+}
+
+.bookingInner h2 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 400;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 0.3rem;
+}
+
+.bookingInner h2 em {
+  color: var(--rose-light);
+  font-style: italic;
+}
+
+.bookingInner > p {
+  text-align: center;
+  color: rgba(255, 252, 250, 0.45);
+  margin-bottom: 3rem;
+}
+
+.bkGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+}
+
+.fg {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+.fg label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 252, 250, 0.5);
+}
+
+.fg input,
+.fg select,
+.fg textarea {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(200, 123, 94, 0.25);
+  color: #fff;
+  padding: 0.85rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  outline: none;
+  transition: var(--transition-fast);
+  border-radius: 4px;
+}
+
+.fg input:focus,
+.fg select:focus,
+.fg textarea:focus {
+  border-color: var(--rose);
+}
+
+.fg select option {
+  background: var(--dark);
+}
+
+.fg input::placeholder,
+.fg textarea::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.fg textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.bkSubmit {
+  background: var(--rose);
+  color: #fff;
+  border: none;
+  padding: 1rem;
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  margin-top: 0.5rem;
+}
+
+.bkSubmit:hover {
+  background: var(--mauve);
+}
+
+.bkSuccess {
+  background: rgba(200, 123, 94, 0.15);
+  border: 1px solid var(--rose);
+  color: var(--rose-light);
+  padding: 1rem;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.bkError {
+  background: rgba(255, 71, 87, 0.12);
+  border: 1px solid #FF4757;
+  color: #FF9AA3;
+  padding: 1rem;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .bkGrid {
+    grid-template-columns: 1fr;
+  }
+}
